@@ -1,9 +1,9 @@
-import * as fs from 'fs';
-import * as path from 'path';
-import { config } from './config';
-import { IconTheme } from './types';
+import * as fs from "fs";
+import * as path from "path";
+import { config } from "./config";
+import { IconTheme } from "./types";
 
-const distDir = path.join(__dirname, '../themes');
+const distDir = path.join(__dirname, "../themes");
 
 // Ensure themes directory exists
 if (!fs.existsSync(distDir)) {
@@ -24,10 +24,10 @@ function adjustPaths(theme: IconTheme): IconTheme {
     const newDefs: any = {};
     for (const [key, def] of Object.entries(newTheme.iconDefinitions)) {
       let iconPath = (def as any).iconPath;
-      if (iconPath.startsWith('./')) {
-        iconPath = '..' + iconPath.substring(1);
-      } else if (iconPath.startsWith('icons/')) {
-        iconPath = '../' + iconPath;
+      if (iconPath.startsWith("./")) {
+        iconPath = ".." + iconPath.substring(1);
+      } else if (iconPath.startsWith("icons/")) {
+        iconPath = "../" + iconPath;
       }
 
       newDefs[key] = { iconPath };
@@ -39,7 +39,7 @@ function adjustPaths(theme: IconTheme): IconTheme {
 
 const finalConfig = adjustPaths(config);
 
-const outputPath = path.join(distDir, 'hadar-icons.json');
+const outputPath = path.join(distDir, "hadar-icons.json");
 fs.writeFileSync(outputPath, JSON.stringify(finalConfig, null, 2));
 
 console.log(`Icon theme generated at ${outputPath}`);

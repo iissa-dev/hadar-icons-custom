@@ -2348,6 +2348,15 @@
     },
     "vuex-store": {
       "iconPath": "../icons/vuex-store.svg"
+    },
+    "folder-create": {
+      "iconPath": "../icons/create.svg"
+    },
+    "folder-delete": {
+      "iconPath": "../icons/delete.svg"
+    },
+    "folder-restore": {
+      "iconPath": "../icons/restore.svg"
     }
   },
   "fileExtensions": {
@@ -4563,7 +4572,10 @@
     "linux": "folder-linux",
     "macos": "folder-macos",
     "mac": "folder-macos",
-    "apple": "folder-macos"
+    "apple": "folder-macos",
+    "create": "folder-create",
+    "delete": "folder-delete",
+    "restore": "folder-restore"
   },
   "folderNamesExpanded": {
     "src": "folder-src-open",

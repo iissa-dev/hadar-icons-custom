@@ -120,7 +120,7 @@
     "watch": "tsc -watch -p ."
   },
   "devDependencies": {
-    "@types/node": "^16.0.0",
+    "@types/node": "^16.18.126",
     "@types/vscode": "^1.105.0",
     "@vscode/test-web": "^0.0.79",
     "esbuild": "^0.27.3",
